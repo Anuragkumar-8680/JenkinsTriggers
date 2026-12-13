@@ -2,7 +2,9 @@ pipeline{
     agent any
     stages{
         stage('Build'){
-            echo "Build Complete!"
+            steps{
+                echo "Build Complete!"
+            }
         }
     }
 }
